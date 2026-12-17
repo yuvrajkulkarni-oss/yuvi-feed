@@ -1,0 +1,19 @@
+## RECSRecommendations Upload File
+## RECS''## RECS'' indicates a Recommendations pre-process header. Please do not remove these lines.
+## RECS
+## RECSUse this file to upload product display information to Recommendations. Each product has its own row.
+## RECSThe last 100 columns are custom attributes.
+## RECSIf products already exist, uploaded attributes can update their catalog entries.
+## RECSentity.id,entity.name,entity.categoryId,entity.message,entity.thumbnailUrl,entity.value,entity.pageUrl,entity.inventory,entity.margin,entity.last_updated_by,entity.multi_english,entity.availability,entity.tax_country,entity.tax_region,entity.tax_rate,entity.product_type,entity.item_group_id,entity.color,entity.size,entity.brand,entity.gtin
+GS020,Windowpane Wool Blazer,male,Windowpane Wool Blazer,https://dazzling-daffodil-200254.netlify.app/images/product-71.jpg,119.99,https://dazzling-daffodil-200254.netlify.app/p-Windowpane-Wool-Blazer.html?SKUID=GS020,100, ,csv, ,in stock, , , ,male, , , , , 
+GS021,Sherpa Lined Denim Jacket,male,Sherpa Lined Denim Jacket,https://dazzling-daffodil-200254.netlify.app/images/product-72.jpg,89.99,https://dazzling-daffodil-200254.netlify.app/p-Sherpa-Lined-Denim-Jacket.html?SKUID=GS021,100, ,csv, ,in stock, , , ,male, , , , , 
+GS003,Only Check Trouser,male,Only Check Trouser,https://dazzling-daffodil-200254.netlify.app/images/product-03.jpg,49.99,https://dazzling-daffodil-200254.netlify.app/p-Only-Check-Trouser.html?SKUID=GS003,100, ,csv, ,in stock, , , ,male, , , , , 
+GS011,Herschel Supply Men,male,Herschel Supply Men,https://dazzling-daffodil-200254.netlify.app/images/product-11.jpg,69.99,https://dazzling-daffodil-200254.netlify.app/p-Herschel-supply-men.html?SKUID=GS011,100, ,csv, ,in stock, , , ,male, , , , , 
+GS012,Herschel Supply Watch,male,Herschel Supply Watch,https://dazzling-daffodil-200254.netlify.app/images/product-12.jpg,79.99,https://dazzling-daffodil-200254.netlify.app/p-Herschel-supply-watch.html?SKUID=GS012,100, ,csv, ,in stock, , , ,male, , , , , 
+GS001,Esprit Ruffle Shirt,female,Esprit Ruffle Shirt,https://dazzling-daffodil-200254.netlify.app/images/product-01.jpg,16.64,https://dazzling-daffodil-200254.netlify.app/p-Esprit-Ruffle-Shirt.html?SKUID=GS001,100, ,csv, ,in stock, , , ,female, , , , , 
+GS002,Herschel Supply,female,Herschel Supply,https://dazzling-daffodil-200254.netlify.app/images/product-02.jpg,39.99,https://dazzling-daffodil-200254.netlify.app/p-Herschel-supply.html?SKUID=GS002,100, ,csv, ,in stock, , , ,female, , , , , 
+GS004,Classic Trench Coat,female,Classic Trench Coat,https://dazzling-daffodil-200254.netlify.app/images/product-04.jpg,109.99,https://dazzling-daffodil-200254.netlify.app/p-Classic-Trench-Coat.html?SKUID=GS004,100, ,csv, ,in stock, , , ,female, , , , , 
+GS005,Front Pocket Jumper,female,Front Pocket Jumper,https://dazzling-daffodil-200254.netlify.app/images/product-05.jpg,44.99,https://dazzling-daffodil-200254.netlify.app/p-Front-Pocket-Jumper.html?SKUID=GS005,100, ,csv, ,in stock, , , ,female, , , , , 
+GS017,Roll Top Canvas Backpack,unisex,Roll Top Canvas Backpack,https://dazzling-daffodil-200254.netlify.app/images/product-68.jpg,59.99,https://dazzling-daffodil-200254.netlify.app/p-Roll-Top-Canvas-Backpack.html?SKUID=GS017,100, ,csv, ,in stock, , , ,unisex, , , , , 
+GS018,Olive City Backpack,unisex,Olive City Backpack,https://dazzling-daffodil-200254.netlify.app/images/product-69.jpg,64.99,https://dazzling-daffodil-200254.netlify.app/p-Olive-City-Backpack.html?SKUID=GS018,100, ,csv, ,in stock, , , ,unisex, , , , , 
+GS019,Leather Platform Ankle Boots,unisex,Leather Platform Ankle Boots,https://dazzling-daffodil-200254.netlify.app/images/product-70.jpg,94.99,https://dazzling-daffodil-200254.netlify.app/p-Leather-Platform-Ankle-Boots.html?SKUID=GS019,100, ,csv, ,in stock, , , ,unisex, , , , , 
